@@ -6,10 +6,13 @@
 
 Driven by curiosity. Inspired by technology.
 
-<img src="assets/classic-bonsai.svg" width="40%" alt="Classic Japanese bonsai pixel illustration" />
-<img src="koi/koi.gif" width="40%" alt="Animated koi pond" />
+<img src="assets/pixel/banner.svg" width="100%" alt="Animated pixel-art developer skyline" />
 
-<sub>Patience in nature. Creativity in code.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dist/pet.svg">
+  <source media="(prefers-color-scheme: light)" srcset="dist/pet-light.svg">
+  <img src="dist/pet.svg" width="100%" alt="Animated GitHub pet" />
+</picture>
 
 </div>
 
@@ -39,9 +42,9 @@ Driven by curiosity. Inspired by technology.
 ## Small steps, steady progress
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg">
-  <img alt="Animated contribution snake" src="assets/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arcade/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/arcade/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution animation" src="assets/arcade/pacman-contribution-graph.svg" width="100%">
 </picture>
 
 <details>
@@ -63,9 +66,9 @@ Driven by curiosity. Inspired by technology.
 
 <div align="center">
 
-<img src="assets/cyber-zen.svg" width="100%" alt="Cyber Zen — a neon bonsai garden overlooking a futuristic city" />
+<img src="assets/world/gitworld.svg" width="100%" alt="GitWorld — a city built from coding activity" />
 
-**Calm roots. Neon dreams.**
+**Every commit builds a world.**
 
 *Stay curious. Keep building.*
 
