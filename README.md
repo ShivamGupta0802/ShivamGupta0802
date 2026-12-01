@@ -1,5 +1,3 @@
-<img src="assets/pixel/banner.svg" width="100%" alt="Animated pixel-art developer skyline" />
-
 <img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
 
 </div>
@@ -54,10 +52,10 @@
 
 <div align="center">
 
+[Explore my repositories](https://github.com/ShivamGupta0802?tab=repositories)
+
 <img src="assets/pixel/footer.svg" width="100%" alt="Thanks for visiting" />
 
 *Stay curious. Keep building.*
-
-[Explore my repositories](https://github.com/ShivamGupta0802?tab=repositories)
 
 </div>
