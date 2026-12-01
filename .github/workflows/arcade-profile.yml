@@ -19,13 +19,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Pixel Profile
-        run: python3 tools/pixel_profile.py --title "SHIVAM GUPTA" --handle ShivamGupta0802 --tagline "BUILD. LEARN. EXPLORE." --stack JAVA,JS,REACT --theme dusk --character robot --out assets/pixel
-      - name: GitWorld
-        uses: Dasmat13/git-world-action@main
-        with:
-          github_user_name: ShivamGupta0802
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          svg_out_path: assets/world/gitworld.svg
+        run: |
+          python3 tools/pixel_profile.py --title "SHIVAM GUPTA" --handle ShivamGupta0802 --tagline "BUILD. LEARN. EXPLORE." --stack JAVA,JS,REACT --theme dusk --character robot --out assets/pixel
+          mkdir -p /tmp/pixel-cat
+          cat > /tmp/pixel-cat/config.json <<'JSON'
+          {"title":"SHIVAM GUPTA","handle":"ShivamGupta0802","tagline":"BUILD. LEARN. EXPLORE.","card_title":"STATUS.EXE","player":"PLAYER 1","fields":[["NAME","SHIVAM GUPTA"],["CLASS","DEVELOPER"]],"stack":["JAVA","JS","REACT","HTML","CSS"],"status":"LEARNING","quest":"BUILDING USEFUL THINGS","footer":"THANKS FOR VISITING *","footer_hint":"STAY CURIOUS","theme":"ocean","character":"cat"}
+          JSON
+          python3 tools/pixel_profile.py --config /tmp/pixel-cat/config.json --out /tmp/pixel-cat
+          cp /tmp/pixel-cat/status.svg assets/pixel/status.svg
       - name: Pac-Man
         uses: abozanona/pacman-contribution-graph@main
         with:
@@ -37,20 +38,9 @@ jobs:
           cp dist/pacman-contribution-graph*.svg assets/arcade/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/pixel assets/world assets/arcade
+          git add assets/pixel assets/arcade
           if ! git diff --cached --quiet; then
             git commit -m "Refresh arcade profile visuals"
             git pull --rebase
             git push
           fi
-  pet:
-    needs: generate
-    if: always()
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-      - uses: prsdx/github-pet@v1
-        with:
-          username: ShivamGupta0802
-          timezone-offset-minutes: "330"
