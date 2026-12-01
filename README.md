@@ -1,11 +1,3 @@
-<div align="center">
-
-# Hey, I'm Shivam 👋
-
-**Developer · Builder · Problem solver**
-
-Driven by curiosity. Inspired by technology.
-
 <img src="assets/pixel/banner.svg" width="100%" alt="Animated pixel-art developer skyline" />
 
 <img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
