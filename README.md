@@ -12,31 +12,16 @@
 
 ### `$ ls ~/projects`
 
-**1. NeoCash ATM Simulator**
-
-A Java desktop banking simulator featuring account management, PIN authentication, deposits, withdrawals, transaction history and persistent file storage.
-
-**Tech:** `Java` `Swing` `OOP` `File I/O`
-
-[View repository →](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR)
-
-<br/>
-
-**2. CodeAlpha Applications**
-
-A collection of three React applications: an interactive flashcard quiz, random quote generator and fitness tracking dashboard.
-
-**Tech:** `React` `JavaScript` `Vite` `HTML` `CSS`
-
-[View repository →](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main)
-
-<br/>
-
-**3. LeetCode**
-
-A repository for coding practice, data structures and algorithmic problem solving.
-
-[View repository →](https://github.com/ShivamGupta0802/LEETCODE)
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR"><img src="termfolio/project-neocash.svg" alt="NeoCash ATM Simulator — view repository" width="100%"/></a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivamGupta0802/CodeAlpha_tasks-main"><img src="termfolio/project-codealpha.svg" alt="CodeAlpha Applications — view repository" width="100%"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/ShivamGupta0802/LEETCODE"><img src="termfolio/project-leetcode.svg" alt="LeetCode — view repository" width="100%"/></a></td>
+<td width="50%" valign="top"><a href="https://github.com/ShivamGupta0802?tab=repositories"><img src="termfolio/project-summary.svg" alt="All repositories — view repository" width="100%"/></a></td>
+</tr>
+</table>
 
 <br/>
 
