@@ -8,11 +8,7 @@ Driven by curiosity. Inspired by technology.
 
 <img src="assets/pixel/banner.svg" width="100%" alt="Animated pixel-art developer skyline" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dist/pet.svg">
-  <source media="(prefers-color-scheme: light)" srcset="dist/pet-light.svg">
-  <img src="dist/pet.svg" width="100%" alt="Animated GitHub pet" />
-</picture>
+<img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
 
 </div>
 
@@ -66,9 +62,7 @@ Driven by curiosity. Inspired by technology.
 
 <div align="center">
 
-<img src="assets/world/gitworld.svg" width="100%" alt="GitWorld — a city built from coding activity" />
-
-**Every commit builds a world.**
+<img src="assets/pixel/footer.svg" width="100%" alt="Thanks for visiting" />
 
 *Stay curious. Keep building.*
 
