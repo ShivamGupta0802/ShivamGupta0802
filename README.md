@@ -4,11 +4,12 @@
 
 **Developer · Builder · Problem solver**
 
-Exploring ideas, building useful things, and learning along the way.
+Driven by curiosity. Inspired by technology.
 
-<img src="koi/koi.gif" width="360" alt="Animated koi pond" />
+<img src="assets/classic-bonsai.svg" width="40%" alt="Classic Japanese bonsai pixel illustration" />
+<img src="koi/koi.gif" width="40%" alt="Animated koi pond" />
 
-<sub>A little calm in a world of code.</sub>
+<sub>Patience in nature. Creativity in code.</sub>
 
 </div>
 
@@ -23,10 +24,19 @@ Exploring ideas, building useful things, and learning along the way.
 ## My toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,react,vite,html,css,git,github&amp;perline=8" alt="Java, JavaScript, React, Vite, HTML, CSS, Git and GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="40" height="40" alt="java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="javascript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="react" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="vitejs" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="html5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="css3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" height="40" alt="git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original-wordmark.svg" width="40" height="40" alt="GitHub" />
 </p>
 
-## A little progress every day
+<p align="center"><sub>Java · JavaScript · React · Vite · HTML · CSS · Git · GitHub</sub></p>
+
+## Small steps, steady progress
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
@@ -52,6 +62,10 @@ Exploring ideas, building useful things, and learning along the way.
 ---
 
 <div align="center">
+
+<img src="assets/cyber-zen.svg" width="100%" alt="Cyber Zen — a neon bonsai garden overlooking a futuristic city" />
+
+**Calm roots. Neon dreams.**
 
 *Stay curious. Keep building.*
 
