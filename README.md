@@ -10,38 +10,6 @@
 
 <br/>
 
-### `$ cat ~/skills`
-
-<img src="termfolio/skills.svg" alt="Technology coverage across two application repositories" width="100%"/>
-
-<sub>Bars indicate technology coverage across the two featured application repositories, not proficiency ratings.</sub>
-
-<br/>
-
-### `$ ./projects --breakdown`
-
-<img src="termfolio/performance.svg" alt="Project mix and repository link coverage" width="100%"/>
-
-<br/>
-
-### `$ ./stats`
-
-<img src="termfolio/stats.svg" alt="Project statistics" width="100%"/>
-
-<br/>
-
-### `$ ./traits`
-
-<img src="termfolio/traits.svg" alt="Animated developer traits" width="100%"/>
-
-<br/>
-
-### `$ cat ~/id`
-
-<img src="termfolio/idcard.svg" alt="Developer ID card" width="100%"/>
-
-<br/>
-
 ### `$ ls ~/projects`
 
 **1. NeoCash ATM Simulator**
@@ -69,6 +37,30 @@ A collection of three React applications: an interactive flashcard quiz, random 
 A repository for coding practice, data structures and algorithmic problem solving.
 
 [View repository →](https://github.com/ShivamGupta0802/LEETCODE)
+
+<br/>
+
+### `$ cat ~/stack`
+
+`Java` · `Swing` · `JavaScript` · `React` · `Vite` · `HTML` · `CSS` · `Git`
+
+<br/>
+
+### `$ cat ~/id`
+
+<img src="termfolio/idcard.svg" alt="Developer ID card" width="100%"/>
+
+<br/>
+
+### `$ ./stats`
+
+<img src="termfolio/stats.svg" alt="Project statistics" width="100%"/>
+
+<br/>
+
+### `$ ./traits`
+
+<img src="termfolio/traits.svg" alt="Animated developer traits" width="100%"/>
 
 <br/>
 
