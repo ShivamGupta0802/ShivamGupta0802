@@ -1,16 +1,25 @@
-<img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
+<p align="center">
+  <img src="assets/pixel/banner.svg" width="100%" alt="Shivam Gupta — developer portfolio" />
+</p>
 
-</div>
+## Featured projects
 
-## Things I've built
+### [NeoCash ATM Simulator](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR)
+Java desktop banking simulation with account management, transactions and persistent storage.
 
-| Project | A little about it |
-| :--- | :--- |
-| [**NeoCash ATM Simulator**](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR) | Java & Swing desktop app with account management, transactions and persistent storage. |
-| [**CodeAlpha Applications**](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main) | Three React apps for flashcards, quotes and fitness tracking. |
-| [**LeetCode**](https://github.com/ShivamGupta0802/LEETCODE) | A space to practise algorithms and sharpen problem-solving skills. |
+`Java` · `Swing` · `OOP`
 
-## My toolkit
+### [CodeAlpha Applications](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main)
+Three interactive web applications: flashcard quiz, quote generator and fitness dashboard.
+
+`React` · `Vite` · `JavaScript`
+
+### [LeetCode](https://github.com/ShivamGupta0802/LEETCODE)
+Algorithmic problem solving and coding practice.
+
+`Data structures` · `Algorithms`
+
+## Tech stack
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="40" height="40" alt="java" />
@@ -23,9 +32,11 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original-wordmark.svg" width="40" height="40" alt="GitHub" />
 </p>
 
-<p align="center"><sub>Java · JavaScript · React · Vite · HTML · CSS · Git · GitHub</sub></p>
+---
 
-## Small steps, steady progress
+<p align="center">
+  <img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/arcade/pacman-contribution-graph-dark.svg">
@@ -33,29 +44,6 @@
   <img alt="Pac-Man contribution animation" src="assets/arcade/pacman-contribution-graph.svg" width="100%">
 </picture>
 
-<details>
-<summary>Explore my coding activity</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
-  <img alt="3D contribution calendar" src="profile-3d-contrib/profile-green-animate.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ShivamGupta0802&amp;theme=github-dark&amp;hide_border=true">
-  <img alt="Recent contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamGupta0802&amp;theme=github-light&amp;hide_border=true" width="100%">
-</picture>
-
-</details>
-
----
-
-<div align="center">
-
-[Explore my repositories](https://github.com/ShivamGupta0802?tab=repositories)
-
-<img src="assets/pixel/footer.svg" width="100%" alt="Thanks for visiting" />
-
-*Stay curious. Keep building.*
-
-</div>
+<p align="center">
+  <img src="assets/pixel/footer.svg" width="100%" alt="Thanks for visiting" />
+</p>
