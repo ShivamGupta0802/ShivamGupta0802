@@ -1,0 +1,24 @@
+name: Generate Termfolio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'termfolio/generate.mjs'
+      - '.github/workflows/termfolio.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node termfolio/generate.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add termfolio/*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate personalized Termfolio cards"
+            git pull --rebase
+            git push
+          fi
