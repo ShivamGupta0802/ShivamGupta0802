@@ -1,35 +1,77 @@
 <div align="center">
 
-<img src="termfolio/terminal.svg" alt="Shivam Gupta — animated terminal profile" width="100%"/>
+<img src="termfolio/terminal.svg" alt="ShivamGupta0802@github terminal" width="100%"/>
+
+<br/>
+
+<a href="https://github.com/ShivamGupta0802?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=github&logoColor=3fb950" alt="Repositories" height="36"/></a>
 
 </div>
 
-### `$ ls ~/projects`
+<br/>
 
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**NeoCash ATM Simulator**](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR) | Desktop banking simulation with persistent accounts and transactions | Java, Swing |
-| [**CodeAlpha Applications**](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main) | Flashcards, quote generator and fitness dashboard | React, Vite |
-| [**LeetCode**](https://github.com/ShivamGupta0802/LEETCODE) | Algorithmic problem solving and coding practice | DSA |
+### `$ cat ~/skills`
 
-### `$ cat ~/stack`
+<img src="termfolio/skills.svg" alt="Technology coverage across two application repositories" width="100%"/>
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="40" alt="Vite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" alt="HTML" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" alt="CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" alt="Git" />
-</p>
+<sub>Bars indicate technology coverage across the two featured application repositories, not proficiency ratings.</sub>
 
-<img src="termfolio/stats.svg" alt="Project summary" width="100%"/>
+<br/>
 
-<img src="termfolio/traits.svg" alt="Animated developer characters" width="100%"/>
+### `$ ./projects --breakdown`
+
+<img src="termfolio/performance.svg" alt="Project mix and repository link coverage" width="100%"/>
+
+<br/>
+
+### `$ ./stats`
+
+<img src="termfolio/stats.svg" alt="Project statistics" width="100%"/>
+
+<br/>
+
+### `$ ./traits`
+
+<img src="termfolio/traits.svg" alt="Animated developer traits" width="100%"/>
+
+<br/>
+
+### `$ cat ~/id`
 
 <img src="termfolio/idcard.svg" alt="Developer ID card" width="100%"/>
 
+<br/>
+
+### `$ ls ~/projects`
+
+**1. NeoCash ATM Simulator**
+
+A Java desktop banking simulator featuring account management, PIN authentication, deposits, withdrawals, transaction history and persistent file storage.
+
+**Tech:** `Java` `Swing` `OOP` `File I/O`
+
+[View repository →](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR)
+
+<br/>
+
+**2. CodeAlpha Applications**
+
+A collection of three React applications: an interactive flashcard quiz, random quote generator and fitness tracking dashboard.
+
+**Tech:** `React` `JavaScript` `Vite` `HTML` `CSS`
+
+[View repository →](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main)
+
+<br/>
+
+**3. LeetCode**
+
+A repository for coding practice, data structures and algorithmic problem solving.
+
+[View repository →](https://github.com/ShivamGupta0802/LEETCODE)
+
+<br/>
+
 <img src="termfolio/build.svg" alt="Let's build together" width="100%"/>
 
-<sub>Made with [Termfolio](https://github.com/hereisVaibhav/termfolio).</sub>
+<sub>Built using [Termfolio](https://github.com/hereisVaibhav/termfolio) by Vaibhav Shingade.</sub>
