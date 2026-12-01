@@ -1,49 +1,35 @@
-<p align="center">
-  <img src="assets/pixel/banner.svg" width="100%" alt="Shivam Gupta — developer portfolio" />
-</p>
+<div align="center">
 
-## Featured projects
+<img src="termfolio/terminal.svg" alt="Shivam Gupta — animated terminal profile" width="100%"/>
 
-### [NeoCash ATM Simulator](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR)
-Java desktop banking simulation with account management, transactions and persistent storage.
+</div>
 
-`Java` · `Swing` · `OOP`
+### `$ ls ~/projects`
 
-### [CodeAlpha Applications](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main)
-Three interactive web applications: flashcard quiz, quote generator and fitness dashboard.
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| [**NeoCash ATM Simulator**](https://github.com/ShivamGupta0802/NEOCASHATMSIMULATOR) | Desktop banking simulation with persistent accounts and transactions | Java, Swing |
+| [**CodeAlpha Applications**](https://github.com/ShivamGupta0802/CodeAlpha_tasks-main) | Flashcards, quote generator and fitness dashboard | React, Vite |
+| [**LeetCode**](https://github.com/ShivamGupta0802/LEETCODE) | Algorithmic problem solving and coding practice | DSA |
 
-`React` · `Vite` · `JavaScript`
-
-### [LeetCode](https://github.com/ShivamGupta0802/LEETCODE)
-Algorithmic problem solving and coding practice.
-
-`Data structures` · `Algorithms`
-
-## Tech stack
+### `$ cat ~/stack`
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="40" height="40" alt="java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" height="40" alt="javascript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="react" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="vitejs" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" height="40" alt="html5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" height="40" alt="css3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" height="40" alt="git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original-wordmark.svg" width="40" height="40" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="40" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" alt="React" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="40" alt="Vite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="40" alt="HTML" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="40" alt="CSS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="40" alt="Git" />
 </p>
 
----
+<img src="termfolio/stats.svg" alt="Project summary" width="100%"/>
 
-<p align="center">
-  <img src="assets/pixel/status.svg" width="82%" alt="Animated developer status card" />
-</p>
+<img src="termfolio/traits.svg" alt="Animated developer characters" width="100%"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/arcade/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/arcade/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution animation" src="assets/arcade/pacman-contribution-graph.svg" width="100%">
-</picture>
+<img src="termfolio/idcard.svg" alt="Developer ID card" width="100%"/>
 
-<p align="center">
-  <img src="assets/pixel/footer.svg" width="100%" alt="Thanks for visiting" />
-</p>
+<img src="termfolio/build.svg" alt="Let's build together" width="100%"/>
+
+<sub>Made with [Termfolio](https://github.com/hereisVaibhav/termfolio).</sub>
