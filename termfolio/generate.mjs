@@ -1,6 +1,6 @@
 // Termfolio generator, adapted for headless use. See LICENSE.
 import fs from 'node:fs';
-const accent='#d2a8ff'; const values={"handle":"ShivamGupta0802","art":"inv","plan":"[x] Build NeoCash ATM Simulator\n[x] Build React applications\n[~] Practice data structures and algorithms","t_stats":"3 | Featured repositories\n3 | React mini apps\n1 | Java desktop app\n2 | Application stacks","t_traits":"BUILD | Practical applications\nLEARN | Explore new concepts\nFOCUS | Solve problems\nCREATE | Experiment with ideas","t_idh":"DEVELOPER ID","t_id":"DEV-0001","t_bsub":"Projects and technologies I explore.","t_build":"</> | Web Apps | React and Vite\nJ | Desktop Apps | Java and Swing\n{ } | Algorithms | Coding practice\nDB | Persistence | Java file storage\nUI | Interfaces | Practical design\n+ | Next project | Keep exploring","c_sel0":"0","c_sel1":"1","c_sel2":"2","c_sel3":"3","l1":"","l2":"","l3":"","l4":""}; const rows=[["Name","Shivam Gupta"],["Role","Developer"],["Stack","Java / React / JavaScript"],["Focus","Software development"],["Status","Building and learning"]]; const enabled=new Set(['on_stats','on_traits','on_id','on_build']); const document={querySelectorAll:()=>rows.map(([k,v])=>({children:[{value:k},{value:v}],dataset:{}}))}; const $=id=>({value:values[id]||'',checked:enabled.has(id)}); const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); const ascii=s=>Array.from(s).map(c=>c.codePointAt(0)>127?'&#'+c.codePointAt(0)+';':c).join('');
+const accent='#3fb950'; const values={"t_skills":"Java: 50\nReact: 50\nJavaScript: 50\nSwing: 50\nVite: 50\nHTML: 50\nCSS: 50\nGit: 100","t_perf":"Desktop: 33\nWeb: 33\nDSA: 33\nLinked: 100","handle":"ShivamGupta0802","art":"inv","plan":"[x] Build NeoCash ATM Simulator\n[x] Build React applications\n[~] Practice data structures and algorithms","t_stats":"3 | Featured repositories\n3 | React mini apps\n1 | Java desktop app\n2 | Application stacks","t_traits":"BUILD | Practical applications\nLEARN | Explore new concepts\nFOCUS | Solve problems\nCREATE | Experiment with ideas","t_idh":"DEVELOPER ID","t_id":"DEV-0001","t_bsub":"Projects and technologies I explore.","t_build":"</> | Web Apps | React and Vite\nJ | Desktop Apps | Java and Swing\n{ } | Algorithms | Coding practice\nDB | Persistence | Java file storage\nUI | Interfaces | Practical design\n+ | Next project | Keep exploring","c_sel0":"0","c_sel1":"1","c_sel2":"2","c_sel3":"3","l1":"","l2":"","l3":"","l4":""}; const rows=[["Name","Shivam Gupta"],["Role","Developer"],["Stack","Java / React / JavaScript"],["Focus","Software development"],["Status","Building and learning"]]; const enabled=new Set(['on_skills','on_perf','on_stats','on_traits','on_id','on_build']); const document={querySelectorAll:()=>rows.map(([k,v])=>({children:[{value:k},{value:v}],dataset:{}}))}; const $=id=>({value:values[id]||'',checked:enabled.has(id)}); const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); const ascii=s=>Array.from(s).map(c=>c.codePointAt(0)>127?'&#'+c.codePointAt(0)+';':c).join('');
 const ARTS={
 inv:[["..#.....#..","...#...#...","..#######..",".##.###.##.","###########","#.#######.#","#.#.....#.#","...##.##..."],["..#.....#..","#..#...#..#","#.#######.#","###.###.###","###########",".#########.","..#.....#..",".#.......#."]],
 rocket:[["....#....","...###...","..#####..","..#.#.#..","..#####..",".#######.",".#######.","#.#####.#","#.#####.#","..#...#..","...###...","....#...."],["....#....","...###...","..#####..","..#.#.#..","..#####..",".#######.",".#######.","#.#####.#","#.#####.#","..#.#.#..","...###...","...###..."]],
@@ -65,7 +65,7 @@ const kv=(id,max)=>lines(id).slice(0,max).map(l=>{const i=l.lastIndexOf(':');ret
 const pipe=(id,max)=>lines(id).slice(0,max).map(l=>l.split('|').map(s=>s.trim()));
 
 function skillsSVG(A){
-  let b=bar('skills.sh - running')+tx(30,70,'$ ./skills --show',A,14,1);
+  let b=bar('skills.sh - project coverage')+tx(30,70,'$ ./skills --coverage',A,14,1);
   kv('t_skills',8).forEach(([n,v],i)=>{const x=40+(i>>2)*430,y=104+(i&3)*42,W=Math.round(230*v/100);
     b+=tx(x,y+10,n.slice(0,16))+rc(x+140,y,230,10,'#21262d','rx="5"')+rc(x+140,y,0,10,A,'rx="5"',an('width',`0;${W};${W}`,7,'0;.25;1',(i*.15).toFixed(2)))+tx(x+380,y+10,v+'%','#8b949e',13)});
   return svgw(900,280,b);
@@ -76,10 +76,10 @@ function ring(cx,cy,r,sw,v,col,lab,big){
    +tx(cx,cy+(big?9:7),Math.round(v)+'%','#c9d1d9',big?26:20,1,'middle')+tx(cx,cy+r+34,lab.slice(0,14),big?col:'#8b949e',14,big,'middle');
 }
 function perfSVG(A){
-  const L=kv('t_perf',4);while(L.length<4)L.push(['Skill',50]);
+  const L=kv('t_perf',4);while(L.length<4)L.push(['Project',0]);
   const avg=Math.round(L.reduce((s,x)=>s+x[1],0)/4),cols=[A,'#56d4dd','#d2a8ff','#ffa657'];
-  let b=bar('performance.sh - overall')+tx(30,70,'$ ./performance --overall',A,14,1);
-  [L[0],L[1],['OVERALL',avg],L[2],L[3]].forEach(([n,v],i)=>{const cx=100+175*i;
+  let b=bar('projects.sh - breakdown')+tx(30,70,'$ ./projects --breakdown',A,14,1);
+  [L[0],L[1],['LINKED',100],L[2],['App repos',67]].forEach(([n,v],i)=>{const cx=100+175*i;
     b+=i==2?ring(cx,170,62,12,v,'#e3b341',n,true):ring(cx,170,46,10,v,cols[i<2?i:i-1],n,false)});
   return svgw(900,300,b);
 }
