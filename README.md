@@ -27,7 +27,7 @@
 
 ### `$ cat ~/stack`
 
-`Java` · `Swing` · `JavaScript` · `React` · `Vite` · `HTML` · `CSS` · `Git`
+<img src="termfolio/stack.svg" alt="Animated toolkit: Java, Swing, JavaScript, React, Vite, HTML, CSS and Git" width="100%"/>
 
 <br/>
 
