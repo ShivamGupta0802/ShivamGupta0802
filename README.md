@@ -24,10 +24,11 @@
 </table>
 
 <br/>
-
 ### `$ cat ~/stack`
 
-<img src="termfolio/stack.svg" alt="Animated toolkit: Java, Swing, JavaScript, React, Vite, HTML, CSS and Git" width="100%"/>
+<img src="termfolio/stack.svg" alt="Animated technology dashboard" width="100%"/>
+
+<br/>
 
 <br/>
 
