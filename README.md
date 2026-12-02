@@ -52,4 +52,3 @@
 
 <img src="termfolio/build.svg" alt="Let's build together" width="100%"/>
 
-<sub>Built using [Termfolio](https://github.com/hereisVaibhav/termfolio) by Vaibhav Shingade.</sub>
